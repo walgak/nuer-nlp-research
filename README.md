@@ -15,12 +15,15 @@ The underlying application is under development. This public repository document
 | Component | Current state |
 |---|---|
 | English–Thok Naath reference data | 2,656 credited Tatoeba pairs covering 2,237 English sentence IDs are included as source material for review, not assumed to be validated translations. |
+| Contributor access | Registered users can translate while awaiting approval to contribute or review. Access controls and the handling of optional supporting documents have been tested with synthetic accounts. |
 | Bilingual review workflow | Implemented accept, correct, flag and skip actions; independent peer review, alternative proposals and decision history. |
 | Data validation | Implemented consensus rules scoped to meaning and dialect, with stronger agreement requirements for everyday vocabulary. |
 | Training eligibility | Implemented separation of source material, proposed corrections and canonical translations; checks for attribution, consent and grouped evaluation splits. |
 | Model development | Prototype neural translation and speech recognition training pipelines implemented; real-world performance has not yet been established. |
 | Additional corpora | NaathNLP parallel and conversational datasets are additional reference sources planned for integration and human validation, subject to applicable permissions and provenance checks. |
 | Speech synthesis | A longer-term objective, not a completed capability. |
+
+The [research progress log](docs/research-progress.md) records verified milestones and their limits. The 28 December 2026 entry explains how contributor approval works and why self-reported reading ability alone cannot establish review quality.
 
 ## Language-data workflow
 
