@@ -14,6 +14,11 @@ administrator could view a synthetic supporting page during review.
 The page became unavailable after approval. The test confirmed that the
 temporary server data was cleared on shutdown.
 
+A repeat test ran in a fresh Python environment without model training
+libraries. After approval the service returned vocabulary cards to the
+synthetic applicant. The team can check access controls independently
+of model training during pilot preparation.
+
 Tests on a physical phone are still pending. No speakers took part in this
 check. It provides no evidence about usability or translation quality.
 
