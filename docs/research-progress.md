@@ -1,10 +1,12 @@
 # Research progress
 
-## 28 December 2026 | Registration opened on a physical phone
+## 28 December 2026 | Registration code requested from a physical phone
 
 The test build launched on a physical phone and displayed the registration
-form. The phone lost its connection during testing. The team has yet to
-verify registration, account separation and approval on the device.
+form. After a connection interruption, a retry from the phone
+produced a verification code in the local test service. This succeeded
+on the original test build. Completing registration, checking account
+separation and approving the applicant on the device are still pending.
 
 A separate local test reproduced a browser error on the service check.
 After the fix, requests with browser and app headers both received the
