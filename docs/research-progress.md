@@ -1,5 +1,18 @@
 # Research progress
 
+## 28 December 2026 | Keeping test accounts separate on a shared phone
+
+A developer can now prepare a test build that replaces an earlier build
+on the same phone. It uses separate credentials and storage for sample
+accounts, drafts and recordings. The test sign-in screen reports a lost
+connection so an offline session cannot be mistaken for a successful
+approval.
+
+Automated checks rejected a missing test configuration and an ordinary
+service address. The installation checks used simulated device tools.
+Installation and account separation on a physical phone still need
+verification. These checks used no participant data.
+
 ## 28 December 2026 | Rehearsing access checks before a pilot
 
 A temporary test service lets the team rehearse registration and approval
