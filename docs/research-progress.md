@@ -1,5 +1,22 @@
 # Research progress
 
+## 28 December 2026 | Rehearsing access checks before a pilot
+
+A temporary test service lets the team rehearse registration and approval
+with separate applicant and administrator accounts. The service keeps
+sample records outside the research corpus. It disables model training
+and directs verification messages to the test operator.
+
+In a local service test, a synthetic applicant could request a translation
+while waiting for approval. The service denied access to vocabulary tasks
+until approval, then returned a topic list and a sample task. The
+administrator could view a synthetic supporting page during review.
+The page became unavailable after approval. The test confirmed that the
+temporary server data was cleared on shutdown.
+
+Tests on a physical phone are still pending. No speakers took part in this
+check. It provides no evidence about usability or translation quality.
+
 ## 28 December 2026 | Contributor access and privacy
 
 ### Who can contribute
