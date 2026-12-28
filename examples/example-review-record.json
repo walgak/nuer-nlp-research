@@ -1,0 +1,29 @@
+{
+  "notice": "Illustrative schema only. English sentences are invented examples; no Nuer translation is asserted. This is not training or evaluation data and contains no real contributor records.",
+  "example_id": "illustrative-001",
+  "source": {
+    "kind": "synthetic_example",
+    "source_id": null,
+    "source_revision": null,
+    "attribution": null
+  },
+  "original": {
+    "eng": "There are three cups of water.",
+    "nus": null
+  },
+  "proposed_corrections": [],
+  "review": {
+    "decision": "not_reviewed",
+    "dialect": null,
+    "meaning_scope": "quantity and object",
+    "independent_agreements": 0,
+    "adjudication": null
+  },
+  "checks": {
+    "preserve_quantity": "three",
+    "preserve_object": "cups of water",
+    "consent_verified": false,
+    "rights_verified": false,
+    "eligible_for_training": false
+  }
+}
