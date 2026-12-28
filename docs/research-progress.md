@@ -1,5 +1,18 @@
 # Research progress
 
+## 28 December 2026 | Registration opened on a physical phone
+
+The test build launched on a physical phone and displayed the registration
+form. The phone lost its connection during testing. The team has yet to
+verify registration, account separation and approval on the device.
+
+A separate local test reproduced a browser error on the service check.
+After the fix, requests with browser and app headers both received the
+expected response. In a Linux test using a local connection, the Swift
+client checked the service and requested a code for a sample account.
+The service accepted the request. This test did not exercise the phone's
+wireless connection or measure language quality.
+
 ## 28 December 2026 | Keeping test accounts separate on a shared phone
 
 A developer can now prepare a test build that replaces an earlier build
@@ -10,8 +23,7 @@ approval.
 
 Automated checks rejected a missing test configuration and an ordinary
 service address. The installation checks used simulated device tools.
-Installation and account separation on a physical phone still need
-verification. These checks used no participant data.
+These checks used no participant data.
 
 ## 28 December 2026 | Rehearsing access checks before a pilot
 
@@ -32,8 +44,8 @@ libraries. After approval the service returned vocabulary cards to the
 synthetic applicant. The team can check access controls independently
 of model training during pilot preparation.
 
-Tests on a physical phone are still pending. No speakers took part in this
-check. It provides no evidence about usability or translation quality.
+No speakers took part in this check. It provides no evidence about
+usability or translation quality.
 
 ## 28 December 2026 | Contributor access and privacy
 
