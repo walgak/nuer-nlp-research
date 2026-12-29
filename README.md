@@ -23,7 +23,7 @@ The underlying application is under development. This public repository document
 | Additional corpora | NaathNLP parallel and conversational datasets are additional reference sources planned for integration and human validation, subject to applicable permissions and provenance checks. |
 | Speech synthesis | A longer-term objective, not a completed capability. |
 
-The [research progress log](docs/research-progress.md) records verified milestones and their limits. The 28 December 2026 entries cover contributor approval, separation of test accounts and the limits of self-reported reading ability as a measure of review quality. A physical phone successfully requested a test registration code. Verification of the full approval process on that phone is pending.
+The [research progress log](docs/research-progress.md) records verified milestones and their limits. The December 2026 entries cover contributor approval, separation of test accounts and the limits of self-reported reading ability as a measure of review quality. A physical phone successfully requested a test registration code. The revised form checks the code before asking for application details. Testing the full process on the phone is pending.
 
 ## Language-data workflow
 

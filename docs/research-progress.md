@@ -1,5 +1,21 @@
 # Research progress
 
+## 29 December 2026 | Earlier feedback during registration
+
+The development app now checks an eight-character email code before
+asking for education, Nuer reading ability or optional documents. The
+check sends only the email address and code. Applicants still review
+the agreement last. A successful check alone creates no account and
+grants no permission to contribute.
+
+Local tests with sample accounts rejected a wrong code and a code
+replaced after verification. The replacement worked, and the applicant
+could translate while waiting for approval. A separate Swift test with
+a simulated service confirmed that the form kept the answers and sample
+attachment after a late rejection. Navigation on a physical phone still
+needs testing. These checks do not measure completion rates or reviewer
+quality.
+
 ## 28 December 2026 | Registration code requested from a physical phone
 
 The test build launched on a physical phone and displayed the registration
