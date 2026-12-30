@@ -1,5 +1,15 @@
 # Research progress
 
+## 30 December 2026 | Loading feedback in the collection app
+
+The vocabulary and phrase screens now use the same symbol as the
+launch screen while loading. With Reduce Motion enabled, the symbol
+stays still. The screen reader label remains “Loading”.
+
+Local checks covered the artwork at small sizes on light and dark
+backgrounds. Rebuilding the assets reproduced the same files. The
+animation and screen reader behaviour still need testing on a phone.
+
 ## 30 December 2026 | Looking up reference translations before training
 
 A tester reached Translate on a physical phone and tried an everyday

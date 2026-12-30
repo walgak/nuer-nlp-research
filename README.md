@@ -23,7 +23,7 @@ The underlying application is under development. This public repository document
 | Additional corpora | An index of 191,044 NaathNLP conversational rows supports exact lookup in both directions. The separate parallel corpus remains under consideration. |
 | Speech synthesis | A longer-term objective, not a completed capability. |
 
-The [research progress log](docs/research-progress.md) records verified milestones and their limits. The December 2026 entries cover contributor approval, separation of test accounts and the limits of self-reported reading ability as a measure of review quality. A tester reached Translate on a physical phone. Local service checks now cover credited suggestions before and after trainer approval. The updated display still needs a device check.
+The [research progress log](docs/research-progress.md) records verified milestones and their limits. The December 2026 entries cover contributor approval, separation of test accounts and the limits of self-reported reading ability as a measure of review quality. A tester reached Translate on a physical phone. Local service checks now cover credited suggestions before and after trainer approval. The next device check covers source credits and the loading indicator with Reduce Motion enabled.
 
 ## Language-data workflow
 
