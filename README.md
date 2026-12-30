@@ -14,16 +14,16 @@ The underlying application is under development. This public repository document
 
 | Component | Current state |
 |---|---|
-| English–Thok Naath reference data | 2,656 credited Tatoeba pairs covering 2,237 English sentence IDs are included as source material for review, not assumed to be validated translations. |
+| English–Thok Naath reference data | The development app can look up 2,656 credited Tatoeba pairs covering 2,237 English sentence IDs. Trainers can review these pairs. |
 | Contributor access | Registered users can translate while awaiting approval to contribute or review. Access controls and the handling of optional supporting documents have been tested with synthetic accounts. |
 | Bilingual review workflow | Implemented accept, correct, flag and skip actions; independent peer review, alternative proposals and decision history. |
 | Data validation | Implemented consensus rules scoped to meaning and dialect, with stronger agreement requirements for everyday vocabulary. |
 | Training eligibility | Implemented separation of source material, proposed corrections and canonical translations; checks for attribution, consent and grouped evaluation splits. |
 | Model development | Prototype neural translation and speech recognition training pipelines implemented; real-world performance has not yet been established. |
-| Additional corpora | NaathNLP parallel and conversational datasets are additional reference sources planned for integration and human validation, subject to applicable permissions and provenance checks. |
+| Additional corpora | An index of 191,044 NaathNLP conversational rows supports exact lookup in both directions. The separate parallel corpus remains under consideration. |
 | Speech synthesis | A longer-term objective, not a completed capability. |
 
-The [research progress log](docs/research-progress.md) records verified milestones and their limits. The December 2026 entries cover contributor approval, separation of test accounts and the limits of self-reported reading ability as a measure of review quality. A physical phone successfully requested a test registration code. The revised form checks the code before asking for application details. Testing the full process on the phone is pending.
+The [research progress log](docs/research-progress.md) records verified milestones and their limits. The December 2026 entries cover contributor approval, separation of test accounts and the limits of self-reported reading ability as a measure of review quality. A tester reached Translate on a physical phone. Local service checks now cover credited suggestions before and after trainer approval. The updated display still needs a device check.
 
 ## Language-data workflow
 
@@ -56,7 +56,8 @@ See the [proposed research protocol](docs/research-protocol.md), [review rubric]
 ## Data sources and governance
 
 - [Tatoeba](https://tatoeba.org): public collaborative reference sentences, with source-specific attribution and licence requirements.
-- [NaathNLP parallel corpus](https://huggingface.co/datasets/NaathNLP/english_nuer_parallel_translations) and [conversational corpus](https://huggingface.co/datasets/NaathNLP/eng_nuer_open_corpus): reference sources requiring quality assessment, alignment checks and appropriate permissions before use or redistribution.
+- Tajnaam (2026), [English-Nuer (Thok Naath) Conversational Parallel Corpus](https://huggingface.co/datasets/NaathNLP/eng_nuer_open_corpus), NaathNLP on Hugging Face. The [published licence](https://creativecommons.org/licenses/by-nc-sa/4.0/) is CC BY-NC-SA 4.0. The project has separate permission for app use. This lookup adds no training examples.
+- The [NaathNLP parallel corpus](https://huggingface.co/datasets/NaathNLP/english_nuer_parallel_translations) is a separate candidate for future assessment.
 - Newly contributed material: collected with informed participation, attribution and consent appropriate to its intended research use.
 
 Raw reference text is preserved separately from corrections and review outcomes. Original orthographic distinctions and source credits are retained. No identifiable humanitarian narratives, private contributor information, recordings, training weights or source corpora are included here. Any future research release will be subject to applicable rights, consent and ethical review.

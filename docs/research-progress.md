@@ -1,5 +1,32 @@
 # Research progress
 
+## 30 December 2026 | Looking up reference translations before training
+
+A tester reached Translate on a physical phone and tried an everyday
+question. The test service returned no match even though the question
+appeared in the NaathNLP conversational corpus. The service had no
+approved pair or active model and did not consult the reference files.
+
+Translate can now show an exact match from Tatoeba or the
+[NaathNLP conversational corpus](https://huggingface.co/datasets/NaathNLP/eng_nuer_open_corpus)
+(Tajnaam, 2026) with source credit and a reminder that it needs review.
+Current trainer agreement takes priority. Looking up a sentence creates
+no vote or training example. The project has permission for app use.
+This repository distributes no corpus data.
+
+The indexer read both Nuer column names in the published conversational
+file. Of 191,111 rows, it retained 191,044 after excluding 67 whose two
+sides were identical after Unicode, case and whitespace normalization.
+These counts describe rows in one revision, including possible repeats.
+They do not measure translation quality.
+
+A local service test ran seven requests with a sample account awaiting
+approval and repeated them after approval. Both forms of the question,
+their reverse lookups, a Tatoeba pair in both directions and an unknown
+input gave the expected results in both runs. The updated display still
+needs a physical phone test. Fluent speakers have yet to assess the
+wording and alignment.
+
 ## 29 December 2026 | Earlier feedback during registration
 
 The development app now checks an eight-character email code before
