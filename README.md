@@ -15,7 +15,7 @@ The underlying application is under development. This public repository document
 | Component | Current state |
 |---|---|
 | English–Thok Naath reference data | The development app can look up 2,656 credited Tatoeba pairs covering 2,237 English sentence IDs. Trainers can review these pairs. |
-| Contributor access | Registered users can translate while awaiting approval to contribute or review. Access controls and the handling of optional supporting documents have been tested with synthetic accounts. |
+| Contributor access | Applicants report their primary dialect and rate speaking and reading separately. They can translate while awaiting approval to contribute or review. Synthetic accounts were used to test access and the handling of optional documents. |
 | Bilingual review workflow | Implemented accept, correct, flag and skip actions; independent peer review, alternative proposals and decision history. |
 | Data validation | Implemented consensus rules scoped to meaning and dialect, with stronger agreement requirements for everyday vocabulary. |
 | Training eligibility | Implemented separation of source material, proposed corrections and canonical translations; checks for attribution, consent and grouped evaluation splits. |
@@ -23,7 +23,7 @@ The underlying application is under development. This public repository document
 | Additional corpora | An index of 191,044 NaathNLP conversational rows supports exact lookup in both directions. The separate parallel corpus remains under consideration. |
 | Speech synthesis | A longer-term objective, not a completed capability. |
 
-The [research progress log](docs/research-progress.md) records verified milestones and their limits. The December 2026 entries cover contributor approval, separation of test accounts and the limits of self-reported reading ability as a measure of review quality. A tester reached Translate on a physical phone. Local service checks now cover credited suggestions before and after trainer approval. The next device check covers source credits and the loading indicator with Reduce Motion enabled.
+The [research progress log](docs/research-progress.md) records verified milestones and their limits. A tester reached Translate on a physical phone. Local service checks covered credited suggestions before and after trainer approval. The new dialect questions and the transition from applicant to trainer still need a phone test, along with source credits and the loading indicator with Reduce Motion enabled.
 
 ## Language-data workflow
 

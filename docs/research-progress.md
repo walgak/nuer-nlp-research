@@ -1,5 +1,25 @@
 # Research progress
 
+## 31 December 2026 | Dialect and spoken Nuer at registration
+
+Applicants can now report a primary dialect and describe how well they
+speak Nuer separately from how well they read it. Someone who understands
+Nuer but does not speak it can say so. The dialect choices include mixed
+and unsure responses. Administrators can see these answers alongside the
+education level when deciding whether to grant contributor access.
+
+A synthetic applicant verified an email address on a temporary local
+service. The account could translate while awaiting a decision. The
+service blocked submissions and self-approval. After a separate test
+administrator approved the request, the applicant signed in again and
+opened training material without repeating the profile questions.
+Changing the primary dialect preserved the earlier dialect and its
+reported spoken level.
+
+The new flow still needs testing on a physical phone. Self-reports and
+administrative approval do not establish proficiency or review accuracy.
+These checks measured neither language quality nor model performance.
+
 ## 30 December 2026 | Loading feedback in the collection app
 
 The vocabulary and phrase screens now use the same symbol as the
