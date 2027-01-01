@@ -1,5 +1,28 @@
 # Research progress
 
+## 1 January 2027 | Access before approval and after withdrawal
+
+In an iPhone simulator, a new applicant could translate while waiting
+for a decision. A test administrator approved the application through
+the service. When the applicant checked their status, the app opened
+the vocabulary section and retained the selected dialect. The applicant
+did not have to answer the same questions twice.
+
+Separate service tests used synthetic accounts to check the boundaries
+of that access. An invitation still required acceptance of the current
+terms. An administrator could read the four application answers and view
+a sample document. Approval ended access to that document.
+
+After withdrawal the old session stopped working. Signing in again
+allowed the person to review the agreement. Contribution access resumed
+only after fresh acceptance, with a new participation identifier.
+Earlier contributions stayed detached.
+
+The administrator's document viewer and the return to sign-in after
+withdrawal still need a successful simulator check. Physical phone
+testing of the full approval process remains open. These checks used
+sample content and measured no language or model outcomes.
+
 ## 1 January 2027 | Privacy checks for optional supporting pages
 
 An applicant may submit a supporting document for an administrator to
