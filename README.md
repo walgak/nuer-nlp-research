@@ -15,7 +15,7 @@ The underlying application is under development. This public repository document
 | Component | Current state |
 |---|---|
 | English–Thok Naath reference data | The development app can look up 2,656 credited Tatoeba pairs covering 2,237 English sentence IDs. Trainers can review these pairs. |
-| Contributor access | Applicants report their primary dialect and rate speaking and reading separately. They can translate while awaiting approval to contribute or review. Synthetic accounts were used to test access and the handling of optional documents. |
+| Contributor access | Applicants report their primary dialect and rate speaking and reading separately. They can translate while awaiting approval to contribute or review. Tests with synthetic documents verified metadata removal and restricted access to the review copies. |
 | Bilingual review workflow | Implemented accept, correct, flag and skip actions; independent peer review, alternative proposals and decision history. |
 | Data validation | Implemented consensus rules scoped to meaning and dialect, with stronger agreement requirements for everyday vocabulary. |
 | Training eligibility | Implemented separation of source material, proposed corrections and canonical translations; checks for attribution, consent and grouped evaluation splits. |

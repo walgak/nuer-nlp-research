@@ -1,5 +1,22 @@
 # Research progress
 
+## 1 January 2027 | Privacy checks for optional supporting pages
+
+An applicant may submit a supporting document for an administrator to
+review. The phone converts a selected page to a JPEG. The service now
+uses a JPEG decoder that checks the image dimensions before reading
+pixels. It creates a fresh review copy from those pixels. The document
+stays separate from the language corpus.
+
+Synthetic pages kept their pixel dimensions and dominant colours.
+The review copies excluded an embedded description, comments and data
+appended after the image. The service rejected oversized and truncated images.
+A separate test confirmed that approval ended access to the review
+copy. The updated runtime images passed the dependency audit.
+
+This processing cannot remove personal information visible on the page.
+The camera and document picker still need a physical phone test.
+
 ## 31 December 2026 | Dialect and spoken Nuer at registration
 
 Applicants can now report a primary dialect and describe how well they
