@@ -1,5 +1,24 @@
 # Research progress
 
+## 1 January 2027 | Trainer approval in the iPhone simulator
+
+An administrator opened a sample supporting page, closed the preview
+and approved an existing applicant in the app. The request moved from
+pending to approved. The page was no longer available in the approved
+record. A separate invitation test required explicit agreement and
+kept the trainer's chosen dialect.
+
+The simulator also checked two people using the same phone. One saved
+a word and saw the translation in their contribution history. After
+switching accounts, the second person saw their own history and an
+empty pending list. The first person's word appeared in neither place.
+Withdrawing and signing in again required a new consent decision.
+
+All 30 interface tests passed against a disposable service with
+synthetic accounts. The release build compiled without signing.
+Testing on a physical phone, including taking a sample photograph,
+remains open. No participant data or translation quality was assessed.
+
 ## 1 January 2027 | Access before approval and after withdrawal
 
 In an iPhone simulator, a new applicant could translate while waiting
@@ -18,10 +37,9 @@ allowed the person to review the agreement. Contribution access resumed
 only after fresh acceptance, with a new participation identifier.
 Earlier contributions stayed detached.
 
-The administrator's document viewer and the return to sign-in after
-withdrawal still need a successful simulator check. Physical phone
-testing of the full approval process remains open. These checks used
-sample content and measured no language or model outcomes.
+The initial simulator run stopped at the document viewer and failed
+to sign in again after withdrawal. The follow-up above covers the
+successful rerun.
 
 ## 1 January 2027 | Privacy checks for optional supporting pages
 
