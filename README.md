@@ -23,7 +23,7 @@ The underlying application is under development. This public repository document
 | Additional corpora | An index of 191,044 NaathNLP conversational rows supports exact lookup in both directions. The separate parallel corpus remains under consideration. |
 | Speech synthesis | A longer-term objective, not a completed capability. |
 
-The [research progress log](docs/research-progress.md) records verified milestones and their limits. A tester reached Translate on a physical phone. In the iPhone simulator, an administrator reviewed a sample document and approved an applicant. A new applicant kept their chosen dialect and gained access to vocabulary after approval. Further checks covered account switching and fresh consent after withdrawal. The development app now uses the same folded N at launch and sign-in. Physical phone checks remain open for the startup transition with Reduce Motion enabled, source credits and the full approval process.
+The [research progress log](docs/research-progress.md) records verified milestones and their limits. A tester reached Translate on a physical phone. In the iPhone simulator, an administrator reviewed a sample document and approved an applicant. A new applicant kept their chosen dialect and gained access to vocabulary after approval. Further checks covered account switching and fresh consent after withdrawal. A separate test of the temporary service followed one sample account from registration through approval and promotion to administrator. The development app now uses the same folded N at launch and sign-in. Physical phone checks remain open for the startup transition with Reduce Motion enabled, source credits and the full approval process.
 
 ## Language-data workflow
 

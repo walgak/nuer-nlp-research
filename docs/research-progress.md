@@ -1,5 +1,29 @@
 # Research progress
 
+## 2 January 2027 | From registration to administration on one phone
+
+A new practice session gives testers another trainer’s work to review
+even when only one phone is available. Fictional words and sentences
+exercise the normal agreement rules. Two short tones stand in for
+recordings. The service uses temporary storage and does not train a model.
+
+Automated requests to the local service followed one sample applicant.
+An incorrect email code and a registration without agreement were
+rejected. The registered applicant could translate with source credit
+while waiting. Attempts to contribute, review work or administer
+accounts were denied. A test administrator viewed a sample page and
+approved the applicant. The page then became unavailable.
+
+The new trainer could open the review queues. After a separate promotion
+and a fresh sign-in, that account could issue and revoke an invitation.
+A second test retrieved both sound files, submitted an audio assessment
+and reviewed a credited reference pair. The service recorded two reviews
+and awarded points.
+
+These were service checks with synthetic accounts. The full sequence on
+a physical phone, including camera and microphone use, remains unverified.
+The tones cannot establish speech quality or pronunciation accuracy.
+
 ## 2 January 2027 | What contributors see at startup
 
 The development app now keeps the folded N on screen while it checks
