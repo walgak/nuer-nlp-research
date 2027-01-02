@@ -14,6 +14,12 @@ sampled the transition to sign-in every 30 milliseconds. The two
 images were never visible together at those points. Turning on Reduce
 Motion during startup skipped the fade.
 
+In the iPhone simulator, a test confirmed that the installed app
+could load the same launch image at the expected size in both light
+and dark appearances. Another checked that a missing test service
+address did not leave the app stuck on the launch screen. The Android
+release build and an unsigned iOS release build both compiled.
+
 A physical phone check is still needed to see what appears immediately
 after an update. These checks do not measure whether contributors
 recognize the app more easily.
