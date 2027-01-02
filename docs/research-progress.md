@@ -1,5 +1,23 @@
 # Research progress
 
+## 2 January 2027 | What contributors see at startup
+
+The development app now keeps the folded N on screen while it checks
+for a saved account on the iPhone. A returning contributor with a
+saved session can go directly to their account. The sign-in screen
+shows a single mark. The other mobile client and the administration
+pages use the same drawing.
+
+Automated checks compared the shipped images at different sizes and
+checked the artwork for light and dark backgrounds. A Flutter test
+sampled the transition to sign-in every 30 milliseconds. The two
+images were never visible together at those points. Turning on Reduce
+Motion during startup skipped the fade.
+
+A physical phone check is still needed to see what appears immediately
+after an update. These checks do not measure whether contributors
+recognize the app more easily.
+
 ## 1 January 2027 | Trainer approval in the iPhone simulator
 
 An administrator opened a sample supporting page, closed the preview
